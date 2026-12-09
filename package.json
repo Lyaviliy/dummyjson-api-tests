@@ -1,0 +1,17 @@
+{
+  "name": "dummyjson-api-tests",
+  "version": "1.0.0",
+  "description": "API tests for DummyJSON (auth & products) using Playwright",
+  "scripts": {
+    "test": "playwright test",
+    "test:auth": "playwright test tests/auth.spec.ts",
+    "test:products": "playwright test tests/products.spec.ts",
+    "report": "playwright show-report"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}
